@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Systems+Engineering+Student;Exploring+the+World+of+Technology;Learning+%7C+Building+%7C+Exploring;Curiosity+Driven%2C+Technology+Focused" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Systems+Engineering+Student;Exploring+the+World+of+Technology;Learning+%7C+Building+%7C+Exploring;Leveraging+AI+to+Work+Smarter;Curiosity+Driven%2C+Technology+Focused" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,7 +15,9 @@
 
 I'm a Computer Systems Engineering student at **NED University of Engineering & Technology**, currently in my freshman year (2nd semester).
 
-Enthusiastic about technology, programming, and exploring multiple domains of computing. I enjoy understanding how things work, developing technical skills, and turning curiosity into practical knowledge through continuous learning and experimentation.
+Enthusiastic about technology, programming, and exploring multiple domains of computing. I believe in continuous learning, staying up to date with emerging technologies, and leveraging AI tools to enhance productivity, streamline workflows, and work smarter.
+
+I'm always curious to learn, experiment, and turn new knowledge into practical skills.
 
 ## What I Can Do
 
@@ -23,7 +25,7 @@ Enthusiastic about technology, programming, and exploring multiple domains of co
 - Build and style web pages using HTML and CSS
 - Create documents, spreadsheets, presentations, and databases using Microsoft Office
 - Design graphics and visual content using Canva
-- Explore different areas of computing and engineering
+- Leverage AI tools to enhance productivity, accelerate workflows, and support learning and development
 
 ## Languages & Technologies
 
@@ -45,6 +47,7 @@ Enthusiastic about technology, programming, and exploring multiple domains of co
 - Microsoft Excel
 - Microsoft PowerPoint
 - Microsoft Access
+- AI Tools for Learning & Productivity
 
 ## Areas of Interest
 
@@ -53,13 +56,15 @@ Enthusiastic about technology, programming, and exploring multiple domains of co
 - Artificial Intelligence & Machine Learning
 - Cybersecurity & Networking
 - Embedded Systems
+- Emerging Technologies
 
 ## Currently Learning
 
 - Strengthening programming fundamentals
 - Improving problem-solving and logical thinking
-- Exploring different domains of computer engineering
-- Developing practical skills through projects
+- Exploring new technologies and different domains of computing
+- Learning to integrate AI into workflows for smarter and more efficient development
+- Developing practical skills through hands-on projects
 
 ## Connect With Me
 
